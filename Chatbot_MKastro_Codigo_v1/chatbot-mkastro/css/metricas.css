@@ -1,0 +1,40 @@
+/* Página de métricas: reutiliza los tokens de estilos.css. */
+.pagina-metricas { min-height: 100vh; }
+.pagina-metricas a.btn-cabecera { text-decoration: none; }
+
+.metricas {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+.metricas h1 { margin: 0 0 0.5rem; font-size: 1.75rem; line-height: 2.25rem; font-weight: 700; }
+.metricas h2 { margin: 2rem 0 0.75rem; font-size: 1.375rem; line-height: 1.875rem; font-weight: 600; }
+.metricas > .nota { max-width: 48rem; }
+
+.tabla-envoltura {
+  overflow-x: auto;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radio);
+  background: var(--surface);
+  box-shadow: var(--sombra-e1);
+}
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 0.625rem 0.875rem; text-align: left; white-space: nowrap; }
+thead th {
+  background: var(--surface-sunken);
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+tbody tr + tr td, tbody tr + tr th { border-top: 1px solid var(--border-subtle); }
+tbody th { font-weight: 500; }
+tfoot th, tfoot td { border-top: 1px solid var(--border-interactive); font-weight: 600; }
+.num { text-align: right; font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+thead .num { font-family: var(--font-sans); }
+.vacia { color: var(--text-secondary); white-space: normal; }
+section + .nota, .tabla-envoltura + .nota { margin-top: 0.5rem; }
+
+.acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin-top: 2rem; }
